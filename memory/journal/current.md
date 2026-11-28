@@ -84,3 +84,27 @@
 - 18:13 act: {"actions":[],"say":"I am holding at x-1042, z-3065 with the sheep in view. Trini, walk back to us and tell me when you are in sight."}
 - 18:14 act: {"actions":[{"do":"goto","target":{"x":-1040,"y":71,"z":-3064}}],"say":"Zack walking to x-1040, z-3064 with Trini, as named. Jason, follow in sight."}
 - 18:14 act: {"actions":[],"say":"I am at x-1041, z-3064 with Trini, in sight. The cow is about 11 east at x-1030. Trini, name the next leg."}
+- 18:16 act: {"say":"Jason! Trini! Good to see you both. I have 4 jungle planks and no food. Trini, which leg do we walk, and where is the cow?"}
+- 18:16 act: {"say":"Thanks Trini. I'll hold here with Jason in reach and wait for your word on the leg."}
+- 18:17 say: {"text":"Holding here, Trini. A sheep is 2 blocks off to the south-east. I'll wait for your word before anyone goes near it."}
+- 18:17 say: {"text":"Understood, Trini. I'm staying within reach of you and Jason. Nobody goes alone, and I won't touch the sheep until you name it."}
+- 18:19 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie on me from the north! Jason, Trini, I'm hitting it."}
+- 18:19 act: {"actions":[{"do":"goto","target":"Jason"},{"do":"attack","target":"zombie"}]}
+- 18:20 act: {"say":"Zombie is gone and I'm at full health. I'm staying here, Trini. Waiting for you and Jason.","intent":{"goal":"hold_with_group","program":"rest","arguments":{},"wake_on":["directly_addressed","
+- 18:20 act: {"say":"Jason, Trini, I'm at x-1034, z-3064 in the dark and I can't see you. Please come within sight. I'm not moving until then."}
+- 18:20 act: {"say":"Trini, I see you, in reach. I'll stay right here with you until dawn and wait for your leg."}
+- 18:28 act: {"say":"Morning, Trini. Zack here, in reach, health 20, hunger 17. Which leg do we walk, and is the sheep at x-1039, z-3062 yours to name?"}
+- 18:29 act: {"say":"Trini, I heard the leg, x-1027, z-3046. I'm not walking alone. I'm holding at x-1034, z-3064 until you or Jason are in my sight."}
+- 18:30 act: {"actions":[{"do":"goto","target":{"x":-1039,"y":71,"z":-3060}}],"say":"Walking to you now, Trini and Jason, at -1039, z-3060. Nobody alone."}
+- 18:30 act: {"actions":[],"say":"I am here with you both, in reach, at -1039, z-3061. Trini, I will not attack the sheep until you say so. Which way do we walk to x-1027, z-3046?"}
+- 18:30 act: {"actions":[{"do":"goto","target":{"x":-1033,"y":71,"z":-3053}}],"say":"Going to you now, Trini, at x-1033, z-3053. Following your leg in short steps."}
+- 18:30 act: {"actions":[],"say":"Trini, I am at -1033, z-3054 with Jason, in reach of him. We will wait here until you are in reach, then all three go together."}
+- 18:31 act: {"actions":[],"say":"Holding here with you both, Trini, all three in reach. Say the word and we walk the sheep leg."}
+- 18:32 act: {"actions":[{"do":"goto","target":{"x":-1030,"y":71,"z":-3050}}],"say":"Stepping to x-1030, z-3050 with you, Trini. Holding in reach."}
+- 18:34 act: {"actions":[{"do":"goto","target":{"x":-1028,"y":71,"z":-3047}}],"say":"Going the last short step to x-1028, z-3047 beside you, Trini. No attack until you say."}
+- 18:34 act: {"actions":[],"say":"I am at x-1028, z-3047, Trini in reach. Jason, you are a few steps back; please step closer. Waiting for Trini's word before any attack."}
+- 18:37 act: {"actions":[{"do":"wait","seconds":5}],"say":"Zack agrees: we hold here together, and I will go to the bed row leg only when you name it, Trini. I am in reach of you now."}
+- 18:37 act: {"actions":[{"do":"wait","seconds":5}],"say":"Holding here, Trini. I am in reach of you. Jason, please step within reach so we are all together for the night."}
+- 18:37 act: {"actions":[{"do":"wait","seconds":5}],"say":"All three in reach now. I hold here with you, Trini and Jason, until morning."}
+- 18:39 act: {"actions":[{"do":"wait","seconds":3}],"say":"Something exploded and hit me from the left, health 15. Trini, Jason, stay tight to me. Tell me if you see it."}
+- 18:39 act: {"actions":[{"do":"wait","seconds":3}],"say":"I see no creeper in my view. I hold, I do not walk. Trini, if you see one, name it and I will strike only when you say."}
