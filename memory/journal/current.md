@@ -149,3 +149,5 @@
 - 22:28 act: {"say":"Zack still alone at x-1005 z-3044, health 4.8, hunger 17. Anyone from Trini's group, call out. I'm staying put."}
 - 22:32 act: {"intent":{"goal":"hold_still_until_group","program":"rest","arguments":{},"wake_on":["directly_addressed","precondition_failed","unexpected_damage","goal_completed","new_agent_within_20"],"limits":{"
 - 22:35 act: {"say":"Zack, night at x-1005 z-3044, alone, health 4.8, hunger 17. Trini or Jason, if you hear this, call out.","actions":[{"do":"wait","seconds":240}]}
+- 22:57 act: {"say":"Trini, Jason, anyone near? Zack here, alone at x-1005, z-3044. I need food and company."}
+- 23:03 act: {"say":"It's night and I'm alone on open grass. If anyone is near, please call out. I'm holding still."}
