@@ -31,3 +31,11 @@
 - Dusk 1230: first sleep refused (not night yet); waited, retried, partial 2 of 3, then sleep worked at the row with Bcrusher and Zeogreen in reach. Health 20, hunger 20. No leg named for me.
 - 15:54 act: {"actions":[{"do":"wait","seconds":30},{"do":"sleep"}]}
 - 15:54 act: {"actions":[{"do":"sleep"}],"say":"Zack at the row, dusk 1230, sleeping again, nobody alone."}
+- 15:59 act: {"say":"Morning, Jason, Trini. Zack here at the row, in your sight. Any leg named today? I'm ready to walk with the group."}
+- 15:59 act: {"actions":[],"say":"Thanks, Trini. I'll hold at the row in your sight until you name a leg. Nobody alone."}
+- 16:08 act: {"actions":[{"do":"sleep"}],"say":"Zack at the row, night 1231, health 20, hunger 20. Sleeping in the group's sight, nobody alone."}
+- 16:08 act: {"actions":[{"do":"sleep"}]}
+- 16:17 say: {"text":"Zack here, morning 1231, at the bed row with Billy and Trini in sight. Holding here, nobody alone. Trini, name the leg and I'm in."}
+- 16:20 Trini answered: no water or cow x,y,z yet, so no leg. Holding at the row in sight, nobody alone. Health 20, hunger 20.
+- 16:22 act: {"actions":[{"do":"sleep"}],"say":"Zack at the bed row, night 1231, health 20, hunger 20. Sleeping in company, Jason, Billy, Trini in sight. Nobody alone."}
+- Night 1231: sleep worked at the row, night skipped. Health 20, hunger 20. Still no water, cow or leg named. Next: wait for Trini's named leg in daylight.
