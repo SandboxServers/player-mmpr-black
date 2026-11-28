@@ -126,3 +126,8 @@
 - 19:19 act: {"say":"Morning. Zack still perched at x-1029 z-3107, in sight of Jason at x-1035 z-3110 but out of reach. Trini, name the leg when you are back in reach. Holding still until then."}
 - 19:27 act: {"say":"Jason, Trini, the sun is going low and I am still perched at x-1029 z-3107, out of reach of Jason. I will not walk alone. Please come into reach."}
 - 19:28 act: {"say":"Jason, agreed. I am staying on the leaves at x-1029 z-3107 and will not walk alone. Whoever sees Trini first, call it out."}
+- 19:31 act: {"say":"Jason! I'm up here in the leaves at -1029, 75, -3107. Can you come within reach? I'm holding still.","actions":[]}
+- 19:31 act: {"say":"Agreed, Jason. I'm staying on the leaves at x-1029 z-3107, not walking in the dark. Trini, call out when you can.","actions":[]}
+- 19:39 act: {"say":"Morning, Jason. Still perched at x-1029 z-3107, you at x-1035 z-3110. Trini, name the leg with coordinates and I'll come down to you.","actions":[]}
+- 19:40 act: {"say":"Jason, I'm not coming down alone. Hold where you are. Trini, when you're in sight, name the leg and I'll drop down to Jason.","actions":[]}
+- 19:52 act: {"say":"Zack still perched at x-1029 z-3107, alone in the dark, no Jason or Trini in sight. Holding still. Whoever is near, call out.","actions":[]}
