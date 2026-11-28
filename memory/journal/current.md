@@ -108,3 +108,21 @@
 - 18:37 act: {"actions":[{"do":"wait","seconds":5}],"say":"All three in reach now. I hold here with you, Trini and Jason, until morning."}
 - 18:39 act: {"actions":[{"do":"wait","seconds":3}],"say":"Something exploded and hit me from the left, health 15. Trini, Jason, stay tight to me. Tell me if you see it."}
 - 18:39 act: {"actions":[{"do":"wait","seconds":3}],"say":"I see no creeper in my view. I hold, I do not walk. Trini, if you see one, name it and I will strike only when you say."}
+- 18:41 act: {"say":"Morning, Trini. Jason, good to see you. I'm at 15 health and hunger 17, no food on me. I'll stay in reach and walk only when you name the leg."}
+- 18:42 act: {"actions":[{"do":"goto","target":{"x":-1040,"y":71,"z":-3064}}],"say":"Walking Trini's named leg to x-1040, z-3064, with Jason. Nobody goes ahead."}
+- 18:42 act: {"say":"Zack at x-1040, z-3064 with Trini in reach. I see no cow here. I picked up 13 dirt on the way, no food. Trini, what do you see next?"}
+- 18:49 act: {"say":"Agreed, Trini. Holding here in reach of you and Jason tonight. Nobody walks off. I'll wait for your named leg at dawn."}
+- 18:54 act: {"say":"Agreed, Trini. Jason and I walk the named leg to x-1030, z-3085 together, staying in reach.","actions":[{"do":"goto","target":{"x":-1030,"y":71,"z":-3085}}],"intent":{"goal":"walk_named_leg_wa
+- 18:54 act: {"say":"Trini, Jason, I'm in reach now at x-1030, z-3085, with you both. A cow is visible about 20 north at x-1027, z-3105. I won't walk there until you name that leg.","actions":[]}
+- 18:57 act: {"say":"Trini, I'm with you in reach. I'll walk the cow leg toward x-1052, z-3093 right behind you, and stop if I fall back.","actions":[]}
+- 18:57 act: {"say":"Jason, I'm holding here with Trini in reach. I'll only walk when Trini names the leg with real coordinates. Please hold where you are, in sight.","actions":[]}
+- 18:58 act: {"say":"Trini, I'm still at x-1030, z-3085, alone and 21 blocks from you. I won't walk that alone. Please come back into reach of me, and then we walk together.","actions":[]}
+- 19:00 act: {"say":"Stepping to x-1032, z-3086 now, into reach of you, Trini.","actions":[{"do":"goto","target":{"x":-1032,"y":70,"z":-3086}}]}
+- 19:00 act: {"say":"All three of us are in reach now, at x-1032, z-3086. Holding together, Trini. Name the cow leg with coordinates when you are ready.","actions":[]}
+- 19:04 act: {"say":"Agreed. We hold here together through the night, all in reach. I won't walk in the dark.","actions":[]}
+- 19:08 act: {"say":"Walking north with you both to x-1035, z-3110, staying in reach.","intent":{"goal":"walk_named_leg_north","program":"travel","arguments":{"target":{"x":-1035,"y":70,"z":-3110}},"wake_on":["dir
+- 19:08 act: {"say":"My walk failed and I am perched on leaves at x-1029, z-3107. Jason is out of reach below me. I'm holding still until you both are in reach."}
+- 19:11 act: {"say":"Jason, I'm on the leaves at x-1029 z-3107, not able to come down the drop by myself. Trini is not in view. I'm holding still. Trini, please come back into reach and we go on together."}
+- 19:19 act: {"say":"Morning. Zack still perched at x-1029 z-3107, in sight of Jason at x-1035 z-3110 but out of reach. Trini, name the leg when you are back in reach. Holding still until then."}
+- 19:27 act: {"say":"Jason, Trini, the sun is going low and I am still perched at x-1029 z-3107, out of reach of Jason. I will not walk alone. Please come into reach."}
+- 19:28 act: {"say":"Jason, agreed. I am staying on the leaves at x-1029 z-3107 and will not walk alone. Whoever sees Trini first, call it out."}
