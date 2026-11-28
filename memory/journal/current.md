@@ -141,3 +141,6 @@
 - 21:02 act: {"say":"Night again. Zack, alone in the trees at x-1032 z-3111. Trini, Jason, Kimberly, if you can hear me, come find me."}
 - 21:16 say: {"text":"Zack here, up in the dark oak trees near -1032, 75, -3111. Trini, Jason, anyone, I'm holding still. Come find me!"}
 - 21:28 say: {"text":"Zack, dawn 1247, still perched at -1032, 75, -3111, alone. Health 13, hunger 17. Trini, Jason, Billy, anyone in reach? Name a leg and I'll walk it with you."}
+- 21:49 act: {"say":"Zack here, alone on the leaves at -1032, 75, -3111. Anyone from Trini's group near? Calling out."}
+- 22:01 act: {"say":"Zack, night, alone on the leaves at -1032, 75, -3111. Holding still, not walking in the dark. Trini, Jason, anyone: call out."}
+- 22:09 act: {"say":"Zack hit by a creeper, health 4.8, hunger 17, alone on the leaves at -1032, 75, -3111. Anyone near, I need help now. I'm holding still."}
