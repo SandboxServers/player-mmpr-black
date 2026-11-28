@@ -131,3 +131,7 @@
 - 19:39 act: {"say":"Morning, Jason. Still perched at x-1029 z-3107, you at x-1035 z-3110. Trini, name the leg with coordinates and I'll come down to you.","actions":[]}
 - 19:40 act: {"say":"Jason, I'm not coming down alone. Hold where you are. Trini, when you're in sight, name the leg and I'll drop down to Jason.","actions":[]}
 - 19:52 act: {"say":"Zack still perched at x-1029 z-3107, alone in the dark, no Jason or Trini in sight. Holding still. Whoever is near, call out.","actions":[]}
+- 19:56 act: {"say":"Zack here, perched on leaves at -1029, 75, -3107. Trini, Jason, anyone near? I'm holding still until I see a friend."}
+- Waking 1380 (day 1242): still perched at -1029,75,-3107, nobody in sight, health 15.5, hunger 17. Called out; held still through the day. Waiting for Trini or Jason in reach.
+- 20:22 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie on me from the north! I'm hitting back, holding my ground on the leaves."}
+- Morning 1243: a zombie hit me from behind (health 15.5 to 13). Killed it. A reflex moved me to x-1032, z-3111. Still alone, no friend in sight, hunger 17, no food. Holding still.

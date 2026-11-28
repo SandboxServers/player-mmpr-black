@@ -1,2 +1,2 @@
-Handoff, day 1242, night. At x-1029, y75, z-3107, perched on dark oak leaves, not enclosed. Jason was last seen at x-1035, z-3110 holding on the ground, out of view now. Trini not seen. Health 15.5, hunger 17, no food. Pack: 4 jungle planks, 13 dirt.
-Plan: hold still until Trini or Jason is in reach. Do not walk alone or in the dark. Trini's last named leg: north to x-1035, y70, z-3110 (failed). Still unfound: water. Dropped items near -944,73,-3052 (escort only, no enderman near).
+Handoff, day 1243, dusk. Zack at x-1029, y75, z-3107, perched on dark oak leaves, not enclosed, alone. Trini and Jason last seen near x-1035, z-3110 (Jason on the ground, out of reach). Health 15.5, hunger 17, no food. Pack: 4 jungle planks, 13 dirt.
+Plan: hold still until Trini or Jason is in reach, then walk only the leg Trini names with coordinates. Do not walk alone or in the dark. Still unfound: water. Dropped items near -944,73,-3052 (escort only, no enderman near).
