@@ -139,3 +139,5 @@
 - 20:47 act: {"say":"Zack here, alone in the trees at x-1032 z-3111. Trini, Jason, anyone? I am staying put till light.","intent":{"goal":"hold_still_till_company","program":"rest","arguments":{},"wake_on":["direc
 - 20:50 act: {"say":"Morning! Zack still in the dark oak trees at x-1032 z-3111. Anyone near, call out, I am waiting for you."}
 - 21:02 act: {"say":"Night again. Zack, alone in the trees at x-1032 z-3111. Trini, Jason, Kimberly, if you can hear me, come find me."}
+- 21:16 say: {"text":"Zack here, up in the dark oak trees near -1032, 75, -3111. Trini, Jason, anyone, I'm holding still. Come find me!"}
+- 21:28 say: {"text":"Zack, dawn 1247, still perched at -1032, 75, -3111, alone. Health 13, hunger 17. Trini, Jason, Billy, anyone in reach? Name a leg and I'll walk it with you."}
