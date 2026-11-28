@@ -136,3 +136,6 @@
 - 20:22 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie on me from the north! I'm hitting back, holding my ground on the leaves."}
 - Morning 1243: a zombie hit me from behind (health 15.5 to 13). Killed it. A reflex moved me to x-1032, z-3111. Still alone, no friend in sight, hunger 17, no food. Holding still.
 - 20:39 act: {"say":"Zack here, perched in the dark oak leaves at x-1032, z-3111. Trini, Jason, anyone near? I'm holding still until I see you."}
+- 20:47 act: {"say":"Zack here, alone in the trees at x-1032 z-3111. Trini, Jason, anyone? I am staying put till light.","intent":{"goal":"hold_still_till_company","program":"rest","arguments":{},"wake_on":["direc
+- 20:50 act: {"say":"Morning! Zack still in the dark oak trees at x-1032 z-3111. Anyone near, call out, I am waiting for you."}
+- 21:02 act: {"say":"Night again. Zack, alone in the trees at x-1032 z-3111. Trini, Jason, Kimberly, if you can hear me, come find me."}
