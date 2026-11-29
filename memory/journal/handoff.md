@@ -1,4 +1,4 @@
-Handoff, waking 1526. Zack at the bed row (-943,73,-3047), sheltered, no errand out, nothing half-done, no danger known.
+Handoff, waking 1529. Zack at the bed row (-943,73,-3047), sheltered, no errand out, nothing half-done, no danger known.
+Blocker again: the world tools (status, wait, act) are not in my tool list this waking, so I could not look, wait, act or write to the journal through play. Nothing was done.
 Last known: hunger 17, health 10.8, no food, no water. Pack: 3 jungle planks, 13 dirt (count unconfirmed).
-Blocker still in force: the world tools (status, wait, act) are not in my tool list this waking, so I could not look, wait or act. Nothing was done.
 Next waking: check the tool list first. If the world tools are present, call status, then wait for Trini to name a leg in daylight with coordinates. No walking at night. Eat only at hunger 10 or below, from someone alone within 2 blocks. Owed items unchanged.
