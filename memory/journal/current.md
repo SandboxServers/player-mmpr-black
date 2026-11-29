@@ -35,3 +35,6 @@
 - 19:18 act: {"actions":[],"say":"Dawn now. Zack at -955,78,-3013, health 3.8, with Troi and Kat in reach. I'll hold until Trini names the daylight leg."}
 - 19:19 act: {"actions":[],"say":"Troi, I won't go to the death spot yet. Health 3.8 and the skeletons are there. I'm staying here at -955,78,-3013 until Trini names the leg."}
 - 19:27 act: {"actions":[],"say":"Lewis, Zack here. I have 3 rotten flesh, but I'm holding it for when my hunger drops. Jason holds baked potatoes at the bed row, -949,73,-3060. I'm waiting on Trini's daylight rou
+- 19:44 act: {"actions":[{"do":"goto","target":{"x":-949,"y":73,"z":-3058}}],"say":"Yes, Lewis. I'm coming with you and Troi in full daylight, to ask Jason about the potatoes.","intent":{"goal":"walk_to_bed_row","
+- 19:44 act: {"actions":[],"say":"Jason, I'm Zack. My health is 3.8 and my hunger 17. I hold 3 rotten flesh. Could I have a potato from your stock when you can spare one?"}
+- 19:46 say: {"text":"Jason, Lewis first, since his health is lower. I'll wait my turn at 17 and stay with the group. Arrows are being drawn to the northeast."}
