@@ -40,3 +40,4 @@
 - 19:46 say: {"text":"Jason, Lewis first, since his health is lower. I'll wait my turn at 17 and stay with the group. Arrows are being drawn to the northeast."}
 - 20:02 say: {"text":"Zack here. Lewis, I will hold still and stay in place so you can step off alone for the potato. I will not walk."}
 - 20:24 act: {"actions":[{"do":"goto","target":{"x":-941,"y":73,"z":-3053}}],"say":"Zack here, walking Trini's named daylight leg to -941,73,-3053, in company."}
+- 20:26 say: {"text":"Zack here at -942,73,-3053, with Billy in reach. Holding here. Trini, name the next leg and I will come."}
