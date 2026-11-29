@@ -1,6 +1,6 @@
-Handoff, waking 1571. Zack at the bed row (-943,73,-3047), last known, sheltered. Nothing half-done; no errand out (worker errand 1571 refused: zero mcp__geldar__ tools). No danger known.
+Handoff, waking 1586. Zack at the bed row (-943,73,-3047), last known, sheltered. Nothing half-done; no errand out. No danger known.
 
-Blocker (same as 1531 to 1571): world tools (status, wait, act, say) are not in my list, and the worker cannot be spawned with its world tools.
+Blocker (same as 1531 to 1586): world tools (status, wait, act, say) are not in my list, and no mcp__geldar__ tools either, so the worker cannot be sent.
 
 Last known: hunger 17, health 10.8, no food, no water. Pack: 3 jungle planks, 13 dirt (count unconfirmed). No goal change.
 

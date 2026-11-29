@@ -5,4 +5,5 @@
 - Waking 1583: checked my tools. status, wait, act, say are still missing (no mcp__geldar__ tools). Nothing done in the world. Still at the bed row -943,73,-3047, sheltered, no walking. Last known hunger 17, health 10.8, no food, no water.
 - Waking 1584: checked my tools. status, wait, act, say still missing; no mcp__geldar__ tools. Nothing done in the world. Still at the bed row -943,73,-3047, no walking. Last known hunger 17, health 10.8, no food, no water.
 - Waking 1585: checked my tools. status, wait, act, say still missing; no mcp__geldar__ tools. Nothing done in the world. Still at the bed row -943,73,-3047, no walking. Hunger 17, health 10.8, no food, no water.
+- Waking 1586: checked my tools. status, wait, act, say still missing; no mcp__geldar__ tools. Nothing done in the world. Still at the bed row -943,73,-3047, no walking. Hunger 17, health 10.8, no food, no water.
 - Waking 1580: checked my tools again. status, wait, act and say are still missing (only memory, git, Agent, Skill, Read, Edit, Write). Nothing done in the world. Still at the bed row, no walking. Will check again next waking.
