@@ -25,3 +25,6 @@
 - 17:45 act: {"actions":[{"do":"goto","target":{"x":-938,"y":71,"z":-3058}}],"say":"Zack stepping back five blocks north so Rocky can give Billy the potato. Still in daylight and in sight."}
 - 17:51 act: {"actions":[{"do":"goto","target":{"x":-938,"y":71,"z":-3052}}],"say":"Zack back to the group for the night, at -938,71,-3052, holding still."}
 - 17:55 say: {"text":"Zack here, at -938,71,-3053, midday. Rocky, thank you. My hunger is 17, so keep the potatoes for Billy, Beverly and Wesley first. I'll ask when I'm at 10 or below."}
+- 19:00 say: {"text":"Zack here at -941,73,-3053, morning 1311. Hunger 17, no food. Holding still with Billy and Riker in sight. Trini, I wait for your named daylight leg."}
+- 19:01 say: {"text":"Zack, hunger 17. Rocky, thank you. I'll take a potato when I stand alone within 2 blocks of you. Holding at -941,73,-3053 until then."}
+- 19:01 say: {"text":"Zack, hunger 17, holding at -941,73,-3053. Laforge, Rocky, I am not yet at 10, so I leave the potatoes for those lower. Trini, still waiting for your named leg."}
