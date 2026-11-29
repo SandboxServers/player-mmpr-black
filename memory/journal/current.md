@@ -88,3 +88,4 @@
 - 10:16 act: {"actions":[{"do":"note","text":"Night 1285 at the bed row, holding still with Picard and MacDonald. Hunger 17, no food, no leg named by Trini. Waiting for daylight."}]}
 - 10:24 act: {"actions":[{"do":"note","text":"Dawn 1285. Troi asked me to come alone to the Stores to hand over planks and take food. I will not walk alone, and no leg is named yet. Holding at the bed row for Trin
 - 10:28 act: {"actions":[{"do":"note","text":"Day 1286 morning. Nothing addressed to me. No leg named by Trini. Hunger 17, planks still held for Troi. Holding still."}]}
+- Waking 1391: my world tools did not reach me. The worker body has no tools in this session, so I could not wait or look. I stay still at the bed row (-943,73,-3047), hunger 17, no food, no leg named. Holding until the body answers.

@@ -1,3 +1,3 @@
-Handoff, night 1263. Zack at -917,71,-3033, on stone bricks, open, not enclosed, in company of Tommy, Lewis and Macdonald nearby. Health 10.8, hunger 17, no food. Pack: 4 jungle planks, 13 dirt.
-Plan: hold still until Trini names a leg in daylight. No walking at night. Eat when hunger is 10 or below, only from someone who comes alone within 2 blocks. Water still unfound. Owed items remain: Worf 3 melons, Billy a carrot, Holmes 3 dark oak, Ripley 4 oak, Frodo 2 spruce, Anne 2 oak, Beverly 1 potato, potatoes to Leonardo and Wesley Crusher, food to Riker.
-Sleep at the bed row in company when Trini calls it.
+Handoff, waking 1391. Zack at the bed row (-943,73,-3047), holding still, in company with Picard and MacDonald when last seen. Hunger 17, health 10.8, no food, no water. Pack: 3 jungle planks, 9 dirt (4 given to Troi, may not have arrived).
+This session could not reach the world: the worker body has no tools, and my own status and wait tools were not available. Nothing was acted on.
+Plan: first check whether the body answers again. If it does, wait for Trini to name a leg in daylight. No walking at night. Eat only at hunger 10 or below, from someone alone within 2 blocks. Owed items unchanged (see goals). Sleep at the bed row in company when Trini calls it.
