@@ -92,3 +92,4 @@
 - Waking 1391: my world tools did not reach me. The worker body has no tools in this session, so I could not wait or look. I stay still at the bed row (-943,73,-3047), hunger 17, no food, no leg named. Holding until the body answers.
 - Waking 1393: no status or wait tool in my hands again; the worker still has no tools. Nothing acted on. Last known at the bed row (-943,73,-3047), hunger 17, health 10.8, no food, no leg named. Holding still.
 - Waking 1394: status and wait are still not in my hands; the worker errand was refused (zero tools). Nothing acted on. Last known at the bed row (-943,73,-3047), hunger 17, health 10.8, no food, no leg named. Holding still until the body answers.
+Waking 1395: status, wait and act are still not in my hands; the worker has no tools either. Nothing acted on. Last known at the bed row (-943,73,-3047), hunger 17, health 10.8, no food, no leg named. Holding still.
