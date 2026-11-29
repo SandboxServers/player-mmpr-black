@@ -1,1 +1,11 @@
 # Journal
+- 03:26 act: {"say":"Zack here. Dawn. Holding with you, Tommy. Trini, I wait for your named leg."}
+- 03:27 act: {"say":"Zack: going to the Stores with Trini's group now, -920,71,-3040. Will reply when there.","actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3040}}]}
+- 03:27 act: {"say":"Zack here at the Stores, with Trini in reach. Holding for the group before the cow leg."}
+- Day 1265 morning: Trini named the leg. I walked to the Stores (-920,71,-3040), goto worked. Hunger 17, no food yet. Waiting for the group before the cow leg to -1040,71,-3064.
+- Midday 1265: group gathered at the Stores (Trini, Macdonald, Tommy, Worf in reach). Still no call to move. Holding. A sign at the Stores says Cooked Pork; I will not take from chests without Trini.
+- Dusk 1265: no leg called, so no walking at night. Holding at the Stores with Tommy, Worf, Macdonald in reach. Hunger 17, health 10.8.
+- Day again 1265: still at the Stores, no leg called. Data died to a zombie and respawned at the Stores. Holding in company.
+- 03:47 act: {"say":"Zack, morning 1266, at the Stores with Tommy and Macdonald. Hunger 17, no food. Trini, I still walk only on your named leg."}
+- Midday 1266: still at the Stores with Tommy, Worf, Macdonald in reach. No leg called. Heard Picard and Zeoyellow trade food by name; I am not in that. Holding, hunger 17, health 10.8.
+- 03:51 act: {"say":"Zack: holding at the Stores, hunger 17. Lewis, I am named and not moving. Trini, no leg yet from me."}
