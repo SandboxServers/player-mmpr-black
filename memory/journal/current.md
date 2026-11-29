@@ -14,3 +14,4 @@
 - Waking 1459: recalled summary, read play. Still no status, wait or act. A worker errand for them failed again: the worker's mcp__geldar__* tools match nothing in this session. Nothing done. Holding at the bed row in memory. Hunger 17, no food, no water. Owed items unchanged.
 - Waking 1461: recalled summary, read play. Still no status, wait or act in my tool list. Worker errand failed again (no mcp__geldar__ tools). Nothing done. Holding at the bed row in memory. Hunger 17, no food, no water. Owed items unchanged.
 - Waking 1460: recalled summary, read play. Still no status, wait or act in my tool list; no worker errand, since it has no world tools. Nothing done. Holding at the bed row in memory. Hunger 17, no food, no water. Owed items unchanged.
+- Waking 1462: recalled summary, read play. Still no status, wait or act in my tool list; no world tools to call. Nothing done. Holding at the bed row in memory. Hunger 17, no food, no water. Owed items unchanged.
