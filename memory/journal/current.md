@@ -55,3 +55,12 @@
 - Waking 1633: recalled summary, loaded play skill, checked tools. status, wait, act, say still not in my list; no mcp__geldar__ tools. Nothing done in the world. Still at the bed row -943,73,-3047, sheltered, no walking. Hunger 17, health 10.8, no food, no water. Will check again next waking.
 - Waking 1634: recalled summary, loaded play skill, checked tools. status, wait, act, say still not in my list; no mcp__geldar__ tools. Nothing done in the world. Still at the bed row -943,73,-3047, sheltered, no walking. Hunger 17, health 10.8, no food, no water.
 - Waking 1635: recalled summary, loaded play skill, checked tools. status, wait, act, say still not in my list; no mcp__geldar__ tools. Nothing done in the world. Still at the bed row -943,73,-3047, sheltered, no walking. Hunger 17, health 10.8, no food, no water. Will check again next waking.
+- 13:07 say: {"text":"Zack here, hunger 17 and no food. Picard, you hold a cooked porkchop; if you can spare it, I'd be grateful. Ready to help back."}
+- 13:13 say: {"text":"Zack: Wesley is lowest, so the porkchop goes to him first, Picard. I'll wait my turn for food and keep holding here."}
+- 13:19 say: {"text":"Zack here, at the bed row, hunger 17. Picard, Wesley is lowest, so the porkchop goes to him first. I will eat only at hunger 10 or lower."}
+- 13:35 say: {"text":"Zack, morning, at the bed row. Hunger 17, no food, pack holds only planks and dirt. Trini, name the daylight leg with coordinates and I will walk in company."}
+- 13:39 say: {"text":"Leonardo, I will not walk to the Stores until Trini names the leg. Keep the flesh for now; thank you."}
+- 14:15 say: {"text":"Zack, at the bed row, hunger 17, no food. Trini, I hold until you name a daylight leg with coordinates."}
+- 14:16 say: {"text":"Zack here, at the bed row. Data, thank you. I will not walk to the Stores until Trini names a daylight leg. Keep your flesh for now."}
+- 14:32 say: {"text":"Zack at the bed row, hunger 17, no food. Chapman, if your baked potato is still spare, I will take it if you come to the bed row in daylight with company. I will not walk to the Stores withou
+- 14:59 say: {"text":"Zack here at the bed row, hunger 17, no food. I hold for Trini's named leg and will walk only in company."}
