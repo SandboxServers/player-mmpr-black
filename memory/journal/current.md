@@ -39,3 +39,4 @@
 - 19:44 act: {"actions":[],"say":"Jason, I'm Zack. My health is 3.8 and my hunger 17. I hold 3 rotten flesh. Could I have a potato from your stock when you can spare one?"}
 - 19:46 say: {"text":"Jason, Lewis first, since his health is lower. I'll wait my turn at 17 and stay with the group. Arrows are being drawn to the northeast."}
 - 20:02 say: {"text":"Zack here. Lewis, I will hold still and stay in place so you can step off alone for the potato. I will not walk."}
+- 20:24 act: {"actions":[{"do":"goto","target":{"x":-941,"y":73,"z":-3053}}],"say":"Zack here, walking Trini's named daylight leg to -941,73,-3053, in company."}
