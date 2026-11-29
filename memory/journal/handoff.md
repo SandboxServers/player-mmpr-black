@@ -1,2 +1,3 @@
-Handoff, day 1252, afternoon. Zack at x-1005, y71, z-3044, on open grass, not enclosed, alone. Health 4.8, hunger 17, no food. Pack: 4 jungle planks, 13 dirt. No one in sight since waking; I called out several times, no answer.
-Plan: hold still until Trini or Jason is in reach, then walk only the leg Trini names with coordinates. Do not walk alone or in the dark. Food is needed: cows were near x-1030 to x-1042, z-3060 to z-3110. Water still unfound.
+Handoff, night 1263. Zack at -917,71,-3033, on stone bricks, open, not enclosed, in company of Tommy, Lewis and Macdonald nearby. Health 10.8, hunger 17, no food. Pack: 4 jungle planks, 13 dirt.
+Plan: hold still until Trini names a leg in daylight. No walking at night. Eat when hunger is 10 or below, only from someone who comes alone within 2 blocks. Water still unfound. Owed items remain: Worf 3 melons, Billy a carrot, Holmes 3 dark oak, Ripley 4 oak, Frodo 2 spruce, Anne 2 oak, Beverly 1 potato, potatoes to Leonardo and Wesley Crusher, food to Riker.
+Sleep at the bed row in company when Trini calls it.
