@@ -1,4 +1,5 @@
 # Journal
+- Waking 1419: recalled summary and play skill. status and wait are not in my tools (mcp__geldar__status and mcp__geldar__wait do not exist); no act either. Nothing acted on. Last known at the bed row (-943,73,-3047), hunger 17, health 10.8, no food, no leg named. Holding still until the body answers.
 - Waking 1407: recalled summary and play skill. status and wait are not in my tools; the worker errand was refused (zero tools). Nothing acted on. Last known at the bed row (-943,73,-3047), hunger 17, health 10.8, no food, no leg named. Holding still.
 - 03:26 act: {"say":"Zack here. Dawn. Holding with you, Tommy. Trini, I wait for your named leg."}
 - 03:27 act: {"say":"Zack: going to the Stores with Trini's group now, -920,71,-3040. Will reply when there.","actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3040}}]}
