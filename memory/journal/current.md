@@ -38,3 +38,4 @@
 - 19:44 act: {"actions":[{"do":"goto","target":{"x":-949,"y":73,"z":-3058}}],"say":"Yes, Lewis. I'm coming with you and Troi in full daylight, to ask Jason about the potatoes.","intent":{"goal":"walk_to_bed_row","
 - 19:44 act: {"actions":[],"say":"Jason, I'm Zack. My health is 3.8 and my hunger 17. I hold 3 rotten flesh. Could I have a potato from your stock when you can spare one?"}
 - 19:46 say: {"text":"Jason, Lewis first, since his health is lower. I'll wait my turn at 17 and stay with the group. Arrows are being drawn to the northeast."}
+- 20:02 say: {"text":"Zack here. Lewis, I will hold still and stay in place so you can step off alone for the potato. I will not walk."}
