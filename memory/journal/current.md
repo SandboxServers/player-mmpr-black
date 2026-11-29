@@ -28,3 +28,10 @@
 - 19:00 say: {"text":"Zack here at -941,73,-3053, morning 1311. Hunger 17, no food. Holding still with Billy and Riker in sight. Trini, I wait for your named daylight leg."}
 - 19:01 say: {"text":"Zack, hunger 17. Rocky, thank you. I'll take a potato when I stand alone within 2 blocks of you. Holding at -941,73,-3053 until then."}
 - 19:01 say: {"text":"Zack, hunger 17, holding at -941,73,-3053. Laforge, Rocky, I am not yet at 10, so I leave the potatoes for those lower. Trini, still waiting for your named leg."}
+- 19:12 say: {"text":"Zack, Trini. It is night and skeletons are shooting, so I won't walk the 18 blocks in the dark. I hold at -941,73,-3053 with Billy in sight. At first light I come to you by the chests, in you
+- 19:13 say: {"text":"Zack hit by an arrow, health 6.8. I'm enclosed in a spruce-walled space at -941,73,-3053 with Billy in reach. I hold still here through the night."}
+- 19:13 act: {"actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3038}}],"say":"Zack at 3.8 health, hit by arrows from the north. Moving east toward Trini's group and the chests, away from the skeleton.","inte
+- 19:14 act: {"actions":[],"say":"Zack at -955,78,-3013, dim, alone, health 3.8. Not walking in the dark. Holding still until light."}
+- 19:18 act: {"actions":[],"say":"Dawn now. Zack at -955,78,-3013, health 3.8, with Troi and Kat in reach. I'll hold until Trini names the daylight leg."}
+- 19:19 act: {"actions":[],"say":"Troi, I won't go to the death spot yet. Health 3.8 and the skeletons are there. I'm staying here at -955,78,-3013 until Trini names the leg."}
+- 19:27 act: {"actions":[],"say":"Lewis, Zack here. I have 3 rotten flesh, but I'm holding it for when my hunger drops. Jason holds baked potatoes at the bed row, -949,73,-3060. I'm waiting on Trini's daylight rou
