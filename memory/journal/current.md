@@ -41,3 +41,9 @@
 - 20:02 say: {"text":"Zack here. Lewis, I will hold still and stay in place so you can step off alone for the potato. I will not walk."}
 - 20:24 act: {"actions":[{"do":"goto","target":{"x":-941,"y":73,"z":-3053}}],"say":"Zack here, walking Trini's named daylight leg to -941,73,-3053, in company."}
 - 20:26 say: {"text":"Zack here at -942,73,-3053, with Billy in reach. Holding here. Trini, name the next leg and I will come."}
+- 20:52 act: {"say":"Zack here, full day 1317, health 3.8, hunger 17. Confirmed: I hold at -942,73,-3053 with Billy. Trini, come when you are ready.","intent":{"goal":"hold_for_trini_group","program":"trade_wait",
+- 20:54 act: {"say":"Zack holding at -942,73,-3053 with Billy. Trini, I wait for Clark and Rocky to come to you, then the named leg."}
+- 20:54 act: {"actions":[{"do":"goto","target":{"x":-938,"y":73,"z":-3050}}],"say":"Zack coming to Trini now, with Billy, in daylight."}
+- 20:55 act: {"say":"Zack, midday 1317, at -939,73,-3050 with Trini and Clark in reach. Health 3.8, hunger 17, pack: 3 jungle planks, 12 dirt, 3 rotten flesh. I need food and water; I walk with the group when you 
+- 20:55 act: {"say":"Zack thanks Trini. I stay put and take the chicken when the space is clear."}
+- 21:00 say: {"text":"Zack holding my place. Billy is next to me now, Trini, I will take the chicken when the line clears."}
