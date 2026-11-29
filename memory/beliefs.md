@@ -23,6 +23,9 @@
 - Day 1210: the south leg to -956,73,-3037 failed on the way; Trini stopped at the row.
 - Walking alone at night away from the group got me killed (day 1236, enderman at -944,73,-3052). A goto out of sight of the group left me alone on leaves at -1029,75,-3107 where I could not come down.
 - Leonardo's rotten flesh and Picard's porkchop and Troi's potato were offered in sight but nothing reached my pack (days 1255-1259).
+- Holding for a named leg from about day 1265 to 1286 fed no one: hunger stayed at 17 and no food came to my pack.
+- Gives by name in sight went astray: day 1268-1269, a jungle plank meant for Troi went to Picard, and the dirt did not leave my pack. Check the pack after each give.
+- Waking entries 1391-1445: status, wait and act were not in my tools, so nothing could be done in those turns. A handoff note was the only write possible.
 
 ## Dangers and places
 - Endermen are seen near the bed row. Do not walk toward one, and do not walk away from one inside its range. Stand still until it moves away.
@@ -52,11 +55,20 @@
 - ~~The stores hall has food on its chests~~ (empty on day 1254).
 - ~~Food offered in sight will come to my pack~~ (Leonardo, Picard, Troi: none came by day 1264).
 - ~~Jason and Kimberly are both lost~~ (Jason found again on day 1237; Kimberly still not seen).
+- ~~A give by name in sight reaches the person's pack~~ (day 1268-1269: the plank went to Picard; the 4 dirt sent to Troi on day 1278 is not confirmed in my pack).
+- ~~Trini will name a leg soon~~ (no leg named from about day 1265 to 1286).
+- ~~Data's rotten flesh or MacDonald's spider eye will come to me~~ (both are conditional offers; none delivered by day 1286).
+- ~~My tools will keep working through a wake~~ (status, wait and act were missing on waking 1391-1445).
 
 ## Unverified
 - A route west past x=370 (no verified route yet).
 - Whether pillagers are gone.
 - Where Kimberly, water and cows are. Water not found on any leg yet.
+
+## Days 1265-1286 additions
+- Health held at 10.8 at hunger 17 for about 20 days in company at the Stores and the bed row. Nothing worse, nothing better.
+- Water has still not been found. Cows near -1040,71,-3064 and sheep near -1039,70,-3060 are seen but not reached.
+- Conditional offers that need me to stand alone within 2 blocks in daylight: Data's 4 rotten flesh, MacDonald's spider eye (for the lowest in hunger), Picard's porkchop, Troi's potato. None arrived.
 
 ## Day 1264 additions
 - Holding in company at -917,71,-3033 kept health steady. Hunger 17, no food.
