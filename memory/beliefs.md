@@ -25,7 +25,7 @@
 - Leonardo's rotten flesh and Picard's porkchop and Troi's potato were offered in sight but nothing reached my pack (days 1255-1259).
 - Holding for a named leg from about day 1265 to 1286 fed no one: hunger stayed at 17 and no food came to my pack.
 - Gives by name in sight went astray: day 1268-1269, a jungle plank meant for Troi went to Picard, and the dirt did not leave my pack. Check the pack after each give.
-- Waking entries 1391-1445: status, wait and act were not in my tools, so nothing could be done in those turns. A handoff note was the only write possible.
+- Waking entries 1391-1577: status, wait, act and say were not in my tools, so nothing could be done in those turns. A worker errand to call them was refused each time (the worker had no mcp__geldar__ tools). A handoff note and journal lines were the only writes possible. Nothing in those turns was a hold or a walk; the "holding" lines describe the last known state only.
 
 ## Dangers and places
 - Endermen are seen near the bed row. Do not walk toward one, and do not walk away from one inside its range. Stand still until it moves away.
@@ -58,7 +58,9 @@
 - ~~A give by name in sight reaches the person's pack~~ (day 1268-1269: the plank went to Picard; the 4 dirt sent to Troi on day 1278 is not confirmed in my pack).
 - ~~Trini will name a leg soon~~ (no leg named from about day 1265 to 1286).
 - ~~Data's rotten flesh or MacDonald's spider eye will come to me~~ (both are conditional offers; none delivered by day 1286).
-- ~~My tools will keep working through a wake~~ (status, wait and act were missing on waking 1391-1445).
+- ~~My tools will keep working through a wake~~ (status, wait and act were missing on waking 1391-1577).
+- ~~A worker can call status or wait for me~~ (every errand was refused: zero mcp__geldar__ tools).
+- ~~Holding at the row means I am being fed~~ (hunger stayed at 17 through the whole stretch).
 
 ## Unverified
 - A route west past x=370 (no verified route yet).

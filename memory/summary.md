@@ -1,11 +1,11 @@
-# Summary, Zack Taylor (as of day 1286)
+# Summary, Zack Taylor (as of day 287; journal through waking 1577)
 
 Where I am: at the bed row -943,73,-3047, west of the Stores, with MacDonald and Picard in reach. Health 10.8, hunger 17. Holding still until Trini names a leg.
 
 Pack: 3 jungle planks, 13 dirt (4 dirt sent to Troi on day 1278, not confirmed). No food. No water.
 Lost: my pack at -944,73,-3052 (7 dark oak planks, 4 oak planks, 4 jungle planks, melon slice, 2 carrots, baked potato). Probably gone.
 
-What I was doing: days 1236-1254 lost and alone, then found by Trini's group. Days 1254-1286 held at the Stores and the bed row in company, waiting for a leg named by Trini to food and water. No leg named since about day 1265. Several waking turns (1391-1445) had no world tools, so nothing was done in them.
+What I was doing: days 1236-1254 lost and alone, then found by Trini's group. Days 1254-1286 held at the Stores and the bed row in company, waiting for a leg named by Trini to food and water. No leg named since about day 1265. From waking 1391 to 1577 my world tools (status, wait, act, say) were missing from my list, so nothing was done in those turns; only recalls, reads and handoff notes were written.
 
 Lessons:
 - Count nothing as received until it is in my pack.
