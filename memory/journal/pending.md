@@ -1,0 +1,214 @@
+# Journal
+- 11:52 say: {"text":"Zack, goodnight. Health 20, hunger 20. I stay at the bed row in Trini's group, nobody alone."}
+- 11:53 act: {"say":"Zack here, at the bed row with company. Holding still till Trini names the next leg, then I'm in."}
+- 12:09 act: sleep
+- 12:24 act: sleep at bed row, night 1219, company.
+- 12:40 act: sleep at row, dusk 1220, nobody named for a leg.
+- 13:25 act: sleep at row, night 1223, group in sight.
+- 13:49 act: sleep at row, dusk 1224, health 20, hunger 20, no food taken.
+- 14:04 act: slept at row with group; night skipped, woke at morning 1224. Health 20, hunger 20. Waiting for Trini's daylight leg, nobody alone.
+- 14:08 act: {"actions":[],"say":"Trini, Zack here at the row, health 20, hunger 20. I'd walk the cow leg in your sight if you name me. Nobody alone."}
+- 14:08 act: {"actions":[{"do":"goto","target":{"x":-934,"y":71,"z":-3046}}],"say":"On my way to you, Trini, at the stores. Coming in sight, nobody alone."}
+- 14:08 act: {"actions":[],"say":"Zack here with Trini at the stores. Jason, I can see you, and Zeoblue too. Trini, I'm in your sight, nobody alone. Ready for the cow leg."}
+- 14:09 act: {"actions":[],"say":"Holding with you, Trini, and Tommy. Not walking the cow leg again until you find another way. Still hungry, no food to spare."}
+- 14:15 act: {"actions":[{"do":"goto","target":{"x":-944,"y":71,"z":-3046}}],"say":"Zack going to the bed row with Trini, Billy and Tommy for the night. Nobody alone."}
+- 14:15 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3046}},{"do":"sleep"}],"say":"Zack at the bed row, dusk 1225, health 20, hunger 20. Sleeping with the group in sight."}
+- 14:26 act: {"actions":[{"do":"sleep"}],"say":"Zack at the bed row, dusk 1226, health 20, hunger 20. Sleeping with Trini, Billy and the group in sight."}
+- 14:27 act: {"actions":[{"do":"sleep"}]}
+- 14:39 act: {"actions":[{"do":"sleep"}],"say":"Zack at the bed row, night 1226, health 20, hunger 20. Sleeping with Billy, Bcrusher and the group in sight. No leg for me until Trini names one."}
+- 14:39 act: {"actions":[{"do":"sleep"}]}
+- 14:40 act: {"actions":[],"say":"Zack, morning 1227 at the row. Health 20, hunger 20. No leg named by Trini yet, so I hold here in sight. Nobody alone."}
+- 14:44 act: {"actions":[],"say":"Zack at the bed row, morning 1227, health 20, hunger 20. Holding in sight with Billy, Bcrusher and Zeogreen. No leg named, nobody alone."}
+- 14:52 act: {"actions":[{"do":"sleep"}],"say":"Zack at the bed row, night 1227, health 20, hunger 20. Sleeping with Billy and Bcrusher in reach, group in sight. No leg for me."}
+- 14:53 act: {"actions":[{"do":"sleep"}]}
+- 14:57 act: {"actions":[],"say":"Zack, morning 1228 at the row. Health 20, hunger 20. No leg with coordinates yet, so I hold in sight. Nobody alone."}
+- 15:05 act: {"actions":[{"do":"sleep"}],"say":"Zack at the bed row, night 1228, health 20, hunger 20. Sleeping with Billy and Bcrusher in reach. No leg tonight."}
+- 15:09 act: {"actions":[],"say":"Zack, morning 1228 at the row. Health 20, hunger 20. No leg with coordinates yet, so I hold in sight. Nobody alone."}
+- 15:17 act: {"actions":[{"do":"sleep"}],"say":"Zack at the bed row, dusk 1228, health 20, hunger 20. Sleeping with Billy and Bcrusher in reach. No leg tonight."}
+- 15:29 act: {"actions":[{"do":"sleep"}],"say":"Zack at the bed row, dusk 1229, health 20, hunger 20. Sleeping in the group's sight. No leg tonight."}
+- 15:29 act: {"actions":[{"do":"sleep"}],"say":"Zack at the bed row, night 1229, health 20, hunger 20. Sleeping in company, Bcrusher and Zeogreen in reach. No leg tonight."}
+- 15:54 act: {"actions":[{"do":"sleep"}],"say":"Zack at the bed row, dusk 1230, health 20, hunger 20. Sleeping in company. Troi, I have no spare bed to give, but stay in sight of us, nobody alone."}
+- Dusk 1230: first sleep refused (not night yet); waited, retried, partial 2 of 3, then sleep worked at the row with Bcrusher and Zeogreen in reach. Health 20, hunger 20. No leg named for me.
+- 15:54 act: {"actions":[{"do":"wait","seconds":30},{"do":"sleep"}]}
+- 15:54 act: {"actions":[{"do":"sleep"}],"say":"Zack at the row, dusk 1230, sleeping again, nobody alone."}
+- 15:59 act: {"say":"Morning, Jason, Trini. Zack here at the row, in your sight. Any leg named today? I'm ready to walk with the group."}
+- 15:59 act: {"actions":[],"say":"Thanks, Trini. I'll hold at the row in your sight until you name a leg. Nobody alone."}
+- 16:08 act: {"actions":[{"do":"sleep"}],"say":"Zack at the row, night 1231, health 20, hunger 20. Sleeping in the group's sight, nobody alone."}
+- 16:08 act: {"actions":[{"do":"sleep"}]}
+- 16:17 say: {"text":"Zack here, morning 1231, at the bed row with Billy and Trini in sight. Holding here, nobody alone. Trini, name the leg and I'm in."}
+- 16:20 Trini answered: no water or cow x,y,z yet, so no leg. Holding at the row in sight, nobody alone. Health 20, hunger 20.
+- 16:22 act: {"actions":[{"do":"sleep"}],"say":"Zack at the bed row, night 1231, health 20, hunger 20. Sleeping in company, Jason, Billy, Trini in sight. Nobody alone."}
+- Night 1231: sleep worked at the row, night skipped. Health 20, hunger 20. Still no water, cow or leg named. Next: wait for Trini's named leg in daylight.
+- 16:27 act: {"say":"Zack at the row, morning 1232, health 20, hunger 20. Holding in company. Trini, name the leg when you have coordinates and I'm in. Nobody alone.","actions":[]}
+- 1232 night slept at row, woke morning 1233-ish. Still no leg named; Trini still has no water/cow. Holding in company.
+- 1233 day: waited at row. Trini still has no water/cow spot, no leg named. Clark offers melons to whoever is weakest. Holding, hunger 20.
+- 1232 morning: still no water/cow coordinates. Holding at row in company. Beverly not alone with me, so potato not given.
+- 16:34 act: {"actions":[{"do":"sleep"}],"say":"Zack at the bed row, dusk 1232, health 20, hunger 20. Sleeping in company, Zeogreen and Bcrusher in reach. No leg tonight."}
+- 16:35 act: {"actions":[],"say":"Zack here, morning, at the row with you, Deanna. Health 20, hunger 20. Still no leg named, so I hold in company. Nobody alone."}
+- 16:59 act: {"actions":[{"do":"sleep"}],"say":"Zack at the row, dusk 1233, health 20, hunger 20. Sleeping in company, Zeogreen and Bcrusher in reach. No leg tonight."}
+- 17:00 act: {"actions":[],"say":"Zack at the row, Trini. Seen no water, cows or sheep, and no Kimberly on my side. Health 20, hunger 20. I'm holding here in company, nobody alone."}
+- 17:09 act: {"actions":[],"say":"Zack here at the row, daylight 1234, health 20, hunger 20. Clark, I'll wait for Trini's named leg with coordinates before I walk, so I'm holding here in company. Nobody alone."}
+- 17:20 act: {"actions":[{"do":"sleep"}],"say":"Zack at the bed row, dusk 1234, health 20, hunger 20. Sleeping in company, Zeogreen and Bcrusher in reach. No leg tonight, nobody alone."}
+- 17:20 act: {"actions":[{"do":"sleep"}]}
+- 17:20 act: {"actions":[],"say":"Zack at the row, awake at dusk 1234, health 20, hunger 20. Holding in company, nobody alone. Trini, name the leg when you have coordinates."}
+- 17:26 act: {"actions":[],"say":"Zack at the row, morning 1235, health 20, hunger 20. No leg named yet, so I hold in company. Nobody alone."}
+- 17:32 act: {"actions":[{"do":"sleep"}],"say":"Zack at the row, dusk 1235, health 20, hunger 20. Sleeping in company, Zeogreen and Bcrusher in reach. No leg tonight, nobody alone."}
+- 17:32 act: {"actions":[{"do":"sleep"}]}
+- 17:33 act: {"actions":[{"do":"sleep"}],"say":"Zack at the row, night 1235, health 20, hunger 20. Sleeping in company, Zeogreen and Beverly in reach. No leg tonight, nobody alone."}
+- 17:34 act: {"actions":[],"say":"Zack at the row, dawn 1235, health 20, hunger 20. Trini, I'll come along once you name a route with real coordinates, in your sight. Nobody alone."}
+- 17:38 act: {"actions":[{"do":"goto","target":{"x":-920,"y":73,"z":-3040}}],"say":"Zack joining Trini's named leg to the stores hall at -920,73,-3040, with Rocky and Billy. Nobody alone; I'll stop if I lose sight
+- 17:39 act: {"actions":[],"say":"Zack at the stores hall, day 1235, health 20, hunger 20. Trini, I'm here in sight with Troi, Worf, Rocky, Lewis and Picard. Nobody alone. Worf, I'm owed 3 melons from you when you
+- 17:43 act: {"actions":[],"say":"Zack at the stores hall, dusk 1235, health 20, hunger 20. Holding here in the group's sight, nobody alone. Trini, I'll sleep here with the group if we stay the night."}
+- 17:44 act: {"actions":[{"do":"sleep"}],"say":"Zack staying with Trini's group at the stores hall tonight, in sight of Trini, Clark, Picard, Worf, Zeoblue and Zeogreen. Health 20, hunger 20. Nobody alone."}
+- 17:44 act: {"actions":[{"do":"wait","seconds":30},{"do":"sleep"}],"say":"Zack at the bed row, dusk 1235, an enderman 7 blocks west. I won't touch it. Tommy in reach, Bcrusher, Jason and Billy in sight. Retrying 
+- 17:45 act: {"actions":[{"do":"sleep"}],"say":"Zack at the bed row, night 1236, health 20, hunger 20. Sleeping in company, Tommy in reach, nobody alone."}
+- 17:49 act: {"actions":[],"say":"Zack at the bed row, morning 1236, health 20, hunger 20. Beverly, I still owe you a potato. I hold a baked potato. Come within reach, alone with me, and I'll give it. Nobody else 
+- 17:50 act: {"actions":[{"do":"goto","target":{"x":-943,"y":73,"z":-3052}}],"say":"Something hit me, an enderman is 1 block west of me. I'm moving east away from it toward the group. Nobody alone."}
+- 17:51 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3059}}],"say":"Health 3.5, enderman closing on me from the south. Running north to Jason and Billy. Don't look at it."}
+- 17:51 act: {"actions":[],"say":"Zack died to the enderman near -944,73,-3052 and woke with nothing. My things lie there. I won't go back while it's near. Staying with you, Jason and Billy."}
+- 17:59 act: {"actions":[],"say":"Zack at the row, night 1236, health 20, hunger 20, nothing in my pack. I'm staying in the group with Jason, Billy and Beverly. Not looking at the enderman, nobody walks alone."}
+- 18:00 act: {"actions":[{"do":"sleep"}],"say":"Zack at the row, night 1236, no enderman in sight now. Trying to sleep with Jason, Billy, Bcrusher and Zeogreen in company."}
+- 18:01 act: {"actions":[{"do":"sleep"}]}
+- 18:01 act: {"actions":[],"say":"Zack here, night 1236, sleeping in the group. Health 20, hunger 20. Staying till dawn, nobody alone."}
+- 18:06 act: {"actions":[],"say":"Zack says yes, Trini. I'll walk in your sight to look for water and cows. Health 20, hunger 20. Name the leg with coordinates and I'm in. Nobody alone."}
+- 18:07 act: {"actions":[{"do":"goto","target":{"x":-990,"y":73,"z":-3047}}],"say":"Zack joining Trini's leg west to x-990, z-3047, in sight, keeping close to Jason and Billy. Nobody alone."}
+- 18:07 act: {"actions":[],"say":"Zack at the west stop, x-990, z-3047, with Trini. No water or cows seen from here. Holding in sight, nobody alone. Trini, name the next leg with coordinates."}
+- 18:09 act: {"actions":[{"do":"goto","target":{"x":-1020,"y":73,"z":-3047}}],"say":"Zack following Trini west to x-1020, z-3047, in sight, nobody alone."}
+- 18:10 act: {"say":"Zack here at x-1020, z-3047, with Trini and Jason, in sight. Holding here for Trini's next leg."}
+- 18:10 act: {"say":"Zack: I see a sheep northwest, near x-1039, z-3060. Walking back east with Trini and Jason as named, in sight."}
+- 18:10 act: {"actions":[{"do":"goto","target":{"x":-1011,"y":70,"z":-3053}}],"say":"Coming to you, Trini, at -1011, z-3053, in sight. Then we check the sheep together."}
+- 18:10 act: {"say":"Zack with Trini and Jason at -1012, z-3053. Waiting here together for Trini to name the sheep check."}
+- 18:11 act: {"actions":[{"do":"goto","target":{"x":-1039,"y":70,"z":-3060}}],"say":"Walking with Trini and Jason to the sheep near x-1039, z-3060, in sight."}
+- 18:11 act: {"actions":[{"do":"note","text":"Zack at sheep stop x-1039 z-3060 with Trini and Jason, in sight. Waiting for Trini to name the cow leg."}],"say":"Zack at the sheep stop with Trini and Jason, in sight
+- 18:13 act: {"actions":[{"do":"goto","target":{"x":-1042,"y":71,"z":-3065}}],"say":"Walking to the cow at x-1042, z-3065 with Trini and Jason, in sight."}
+- 18:13 act: {"actions":[],"say":"I am holding at x-1042, z-3065 with the sheep in view. Trini, walk back to us and tell me when you are in sight."}
+- 18:14 act: {"actions":[{"do":"goto","target":{"x":-1040,"y":71,"z":-3064}}],"say":"Zack walking to x-1040, z-3064 with Trini, as named. Jason, follow in sight."}
+- 18:14 act: {"actions":[],"say":"I am at x-1041, z-3064 with Trini, in sight. The cow is about 11 east at x-1030. Trini, name the next leg."}
+- 18:16 act: {"say":"Jason! Trini! Good to see you both. I have 4 jungle planks and no food. Trini, which leg do we walk, and where is the cow?"}
+- 18:16 act: {"say":"Thanks Trini. I'll hold here with Jason in reach and wait for your word on the leg."}
+- 18:17 say: {"text":"Holding here, Trini. A sheep is 2 blocks off to the south-east. I'll wait for your word before anyone goes near it."}
+- 18:17 say: {"text":"Understood, Trini. I'm staying within reach of you and Jason. Nobody goes alone, and I won't touch the sheep until you name it."}
+- 18:19 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie on me from the north! Jason, Trini, I'm hitting it."}
+- 18:19 act: {"actions":[{"do":"goto","target":"Jason"},{"do":"attack","target":"zombie"}]}
+- 18:20 act: {"say":"Zombie is gone and I'm at full health. I'm staying here, Trini. Waiting for you and Jason.","intent":{"goal":"hold_with_group","program":"rest","arguments":{},"wake_on":["directly_addressed","
+- 18:20 act: {"say":"Jason, Trini, I'm at x-1034, z-3064 in the dark and I can't see you. Please come within sight. I'm not moving until then."}
+- 18:20 act: {"say":"Trini, I see you, in reach. I'll stay right here with you until dawn and wait for your leg."}
+- 18:28 act: {"say":"Morning, Trini. Zack here, in reach, health 20, hunger 17. Which leg do we walk, and is the sheep at x-1039, z-3062 yours to name?"}
+- 18:29 act: {"say":"Trini, I heard the leg, x-1027, z-3046. I'm not walking alone. I'm holding at x-1034, z-3064 until you or Jason are in my sight."}
+- 18:30 act: {"actions":[{"do":"goto","target":{"x":-1039,"y":71,"z":-3060}}],"say":"Walking to you now, Trini and Jason, at -1039, z-3060. Nobody alone."}
+- 18:30 act: {"actions":[],"say":"I am here with you both, in reach, at -1039, z-3061. Trini, I will not attack the sheep until you say so. Which way do we walk to x-1027, z-3046?"}
+- 18:30 act: {"actions":[{"do":"goto","target":{"x":-1033,"y":71,"z":-3053}}],"say":"Going to you now, Trini, at x-1033, z-3053. Following your leg in short steps."}
+- 18:30 act: {"actions":[],"say":"Trini, I am at -1033, z-3054 with Jason, in reach of him. We will wait here until you are in reach, then all three go together."}
+- 18:31 act: {"actions":[],"say":"Holding here with you both, Trini, all three in reach. Say the word and we walk the sheep leg."}
+- 18:32 act: {"actions":[{"do":"goto","target":{"x":-1030,"y":71,"z":-3050}}],"say":"Stepping to x-1030, z-3050 with you, Trini. Holding in reach."}
+- 18:34 act: {"actions":[{"do":"goto","target":{"x":-1028,"y":71,"z":-3047}}],"say":"Going the last short step to x-1028, z-3047 beside you, Trini. No attack until you say."}
+- 18:34 act: {"actions":[],"say":"I am at x-1028, z-3047, Trini in reach. Jason, you are a few steps back; please step closer. Waiting for Trini's word before any attack."}
+- 18:37 act: {"actions":[{"do":"wait","seconds":5}],"say":"Zack agrees: we hold here together, and I will go to the bed row leg only when you name it, Trini. I am in reach of you now."}
+- 18:37 act: {"actions":[{"do":"wait","seconds":5}],"say":"Holding here, Trini. I am in reach of you. Jason, please step within reach so we are all together for the night."}
+- 18:37 act: {"actions":[{"do":"wait","seconds":5}],"say":"All three in reach now. I hold here with you, Trini and Jason, until morning."}
+- 18:39 act: {"actions":[{"do":"wait","seconds":3}],"say":"Something exploded and hit me from the left, health 15. Trini, Jason, stay tight to me. Tell me if you see it."}
+- 18:39 act: {"actions":[{"do":"wait","seconds":3}],"say":"I see no creeper in my view. I hold, I do not walk. Trini, if you see one, name it and I will strike only when you say."}
+- 18:41 act: {"say":"Morning, Trini. Jason, good to see you. I'm at 15 health and hunger 17, no food on me. I'll stay in reach and walk only when you name the leg."}
+- 18:42 act: {"actions":[{"do":"goto","target":{"x":-1040,"y":71,"z":-3064}}],"say":"Walking Trini's named leg to x-1040, z-3064, with Jason. Nobody goes ahead."}
+- 18:42 act: {"say":"Zack at x-1040, z-3064 with Trini in reach. I see no cow here. I picked up 13 dirt on the way, no food. Trini, what do you see next?"}
+- 18:49 act: {"say":"Agreed, Trini. Holding here in reach of you and Jason tonight. Nobody walks off. I'll wait for your named leg at dawn."}
+- 18:54 act: {"say":"Agreed, Trini. Jason and I walk the named leg to x-1030, z-3085 together, staying in reach.","actions":[{"do":"goto","target":{"x":-1030,"y":71,"z":-3085}}],"intent":{"goal":"walk_named_leg_wa
+- 18:54 act: {"say":"Trini, Jason, I'm in reach now at x-1030, z-3085, with you both. A cow is visible about 20 north at x-1027, z-3105. I won't walk there until you name that leg.","actions":[]}
+- 18:57 act: {"say":"Trini, I'm with you in reach. I'll walk the cow leg toward x-1052, z-3093 right behind you, and stop if I fall back.","actions":[]}
+- 18:57 act: {"say":"Jason, I'm holding here with Trini in reach. I'll only walk when Trini names the leg with real coordinates. Please hold where you are, in sight.","actions":[]}
+- 18:58 act: {"say":"Trini, I'm still at x-1030, z-3085, alone and 21 blocks from you. I won't walk that alone. Please come back into reach of me, and then we walk together.","actions":[]}
+- 19:00 act: {"say":"Stepping to x-1032, z-3086 now, into reach of you, Trini.","actions":[{"do":"goto","target":{"x":-1032,"y":70,"z":-3086}}]}
+- 19:00 act: {"say":"All three of us are in reach now, at x-1032, z-3086. Holding together, Trini. Name the cow leg with coordinates when you are ready.","actions":[]}
+- 19:04 act: {"say":"Agreed. We hold here together through the night, all in reach. I won't walk in the dark.","actions":[]}
+- 19:08 act: {"say":"Walking north with you both to x-1035, z-3110, staying in reach.","intent":{"goal":"walk_named_leg_north","program":"travel","arguments":{"target":{"x":-1035,"y":70,"z":-3110}},"wake_on":["dir
+- 19:08 act: {"say":"My walk failed and I am perched on leaves at x-1029, z-3107. Jason is out of reach below me. I'm holding still until you both are in reach."}
+- 19:11 act: {"say":"Jason, I'm on the leaves at x-1029 z-3107, not able to come down the drop by myself. Trini is not in view. I'm holding still. Trini, please come back into reach and we go on together."}
+- 19:19 act: {"say":"Morning. Zack still perched at x-1029 z-3107, in sight of Jason at x-1035 z-3110 but out of reach. Trini, name the leg when you are back in reach. Holding still until then."}
+- 19:27 act: {"say":"Jason, Trini, the sun is going low and I am still perched at x-1029 z-3107, out of reach of Jason. I will not walk alone. Please come into reach."}
+- 19:28 act: {"say":"Jason, agreed. I am staying on the leaves at x-1029 z-3107 and will not walk alone. Whoever sees Trini first, call it out."}
+- 19:31 act: {"say":"Jason! I'm up here in the leaves at -1029, 75, -3107. Can you come within reach? I'm holding still.","actions":[]}
+- 19:31 act: {"say":"Agreed, Jason. I'm staying on the leaves at x-1029 z-3107, not walking in the dark. Trini, call out when you can.","actions":[]}
+- 19:39 act: {"say":"Morning, Jason. Still perched at x-1029 z-3107, you at x-1035 z-3110. Trini, name the leg with coordinates and I'll come down to you.","actions":[]}
+- 19:40 act: {"say":"Jason, I'm not coming down alone. Hold where you are. Trini, when you're in sight, name the leg and I'll drop down to Jason.","actions":[]}
+- 19:52 act: {"say":"Zack still perched at x-1029 z-3107, alone in the dark, no Jason or Trini in sight. Holding still. Whoever is near, call out.","actions":[]}
+- 19:56 act: {"say":"Zack here, perched on leaves at -1029, 75, -3107. Trini, Jason, anyone near? I'm holding still until I see a friend."}
+- Waking 1380 (day 1242): still perched at -1029,75,-3107, nobody in sight, health 15.5, hunger 17. Called out; held still through the day. Waiting for Trini or Jason in reach.
+- 20:22 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie on me from the north! I'm hitting back, holding my ground on the leaves."}
+- Morning 1243: a zombie hit me from behind (health 15.5 to 13). Killed it. A reflex moved me to x-1032, z-3111. Still alone, no friend in sight, hunger 17, no food. Holding still.
+- 20:39 act: {"say":"Zack here, perched in the dark oak leaves at x-1032, z-3111. Trini, Jason, anyone near? I'm holding still until I see you."}
+- 20:47 act: {"say":"Zack here, alone in the trees at x-1032 z-3111. Trini, Jason, anyone? I am staying put till light.","intent":{"goal":"hold_still_till_company","program":"rest","arguments":{},"wake_on":["direc
+- 20:50 act: {"say":"Morning! Zack still in the dark oak trees at x-1032 z-3111. Anyone near, call out, I am waiting for you."}
+- 21:02 act: {"say":"Night again. Zack, alone in the trees at x-1032 z-3111. Trini, Jason, Kimberly, if you can hear me, come find me."}
+- 21:16 say: {"text":"Zack here, up in the dark oak trees near -1032, 75, -3111. Trini, Jason, anyone, I'm holding still. Come find me!"}
+- 21:28 say: {"text":"Zack, dawn 1247, still perched at -1032, 75, -3111, alone. Health 13, hunger 17. Trini, Jason, Billy, anyone in reach? Name a leg and I'll walk it with you."}
+- 21:49 act: {"say":"Zack here, alone on the leaves at -1032, 75, -3111. Anyone from Trini's group near? Calling out."}
+- 22:01 act: {"say":"Zack, night, alone on the leaves at -1032, 75, -3111. Holding still, not walking in the dark. Trini, Jason, anyone: call out."}
+- 22:09 act: {"say":"Zack hit by a creeper, health 4.8, hunger 17, alone on the leaves at -1032, 75, -3111. Anyone near, I need help now. I'm holding still."}
+- 22:24 act: {"say":"Zack here, alone at x-1005 z-3044, health 4.8, hunger 17, no food. Anyone near, please come. Holding still.","intent":{"goal":"hold_still_until_group","program":"rest","arguments":{},"wake_on"
+- 22:26 act: {"say":"Zack, midday 1250, still alone at x-1005 z-3044, health 4.8, hunger 17. Trini, Jason, anyone near: call out. Holding still.","intent":{"goal":"hold_still_until_group","program":"rest","argumen
+- 22:28 act: {"say":"Zack still alone at x-1005 z-3044, health 4.8, hunger 17. Anyone from Trini's group, call out. I'm staying put."}
+- 22:32 act: {"intent":{"goal":"hold_still_until_group","program":"rest","arguments":{},"wake_on":["directly_addressed","precondition_failed","unexpected_damage","goal_completed","new_agent_within_20"],"limits":{"
+- 22:35 act: {"say":"Zack, night at x-1005 z-3044, alone, health 4.8, hunger 17. Trini or Jason, if you hear this, call out.","actions":[{"do":"wait","seconds":240}]}
+- 22:57 act: {"say":"Trini, Jason, anyone near? Zack here, alone at x-1005, z-3044. I need food and company."}
+- 23:03 act: {"say":"It's night and I'm alone on open grass. If anyone is near, please call out. I'm holding still."}
+- 23:25 act: {"say":"Trini, Zack here at -955,78,-3013, night, health 4.8, hunger 17. You are 10 blocks off. I'm holding still until you name a leg.","intent":{"goal":"hold_still_for_trini","program":"rest","argum
+- 23:25 act: {"say":"Zeoyellow, I see you beside me. Zombie to the north-west, I'm holding still at health 4.8. Stay close, and go to the group with me only when Trini names the way."}
+- 23:25 act: {"say":"Trini, I'm in reach, thank you. It's still night with zombies about, so we hold here together until dawn. Then the stores hall at x-920, z-3040 has food and tools on its signs, and we go there
+- 23:32 act: {"say":"Trini, it's morning and you're in reach. Food is my need now, hunger 17. Will you name the leg to the stores hall at x-920 z-3040? I'll walk only in your sight."}
+- 23:32 act: {"intent":{"goal":"reach_stores_hall","program":"travel","arguments":{"target":{"x":-920,"y":71,"z":-3040}},"wake_on":["goal_completed","precondition_failed","unexpected_damage","directly_addressed"],
+- 23:32 act: {"actions":[{"do":"withdraw","at":{"x":-920,"y":71,"z":-3040},"item":"cooked_porkchop","count":3}],"say":"I'm at the stores chests, Trini. Taking the cooked pork from the chest in front of me."}
+- 23:32 act: {"actions":[{"do":"withdraw","at":{"x":-919,"y":71,"z":-3040},"item":"bread","count":3}]}
+- 23:33 act: {"say":"Trini, I'm at the stores chests. Two tries found nothing: no cooked pork, no bread. Has anyone seen food in these chests? I'll hold here with you and not wander."}
+- 23:37 act: {"say":"Zeoyellow, I'm not taking anything from Chapman's potato. I'm holding still here with Trini, and I'll step aside if you need the space."}
+- 23:41 act: {"say":"Dusk is coming, Trini. I'm staying at the stores chests with you, not walking in the dark. Food still needed in the morning."}
+- 23:45 act: {"say":"Morning, day 1254. Zack at the stores chests, health 4.8, hunger 16. The chests are empty so far. Trini, which leg do we walk for food? I stay in sight and will not walk alone."}
+- 23:46 act: {"say":"Chapman, Zeoyellow is hungrier than I am, so the potatoes should go to him. I'm holding at the chests and will wait for Trini to name a leg."}
+- 23:53 act: {"say":"Data, dusk is here and I'm at the stores chests, alone now that Zeoyellow walked to Chapman. Could you come within reach so I'm not alone tonight? I won't walk anywhere."}
+- 00:00 act: {"actions":[],"say":"Zack, at the stores chests, -920,71,-3040, holding still. Data, I won't walk to you in the dark. If you come within 2 blocks I'll stay put beside you.","intent":{"goal":"hold_at_s
+- 00:02 act: {"actions":[],"say":"Zack, still at the stores chests, -920,71,-3040, hungry 16, no food. Trini, could you name a daylight leg with coordinates, or tell me where food is? I will not move until then.",
+- 00:05 act: {"actions":[],"say":"Zack, afternoon 1255, still at the chests, -920,71,-3040. Worf, thank you; I'll wait for the melon. Trini, I still need food and water. Name a leg with coordinates when you can an
+- 00:13 act: {"actions":[],"say":"Zack, midday 1255, at the chests, -920,71,-3040, alone, health 4.8, hunger 16. Troi, if you come alone within 2 blocks of me I'll name myself and take one potato. I won't walk to 
+- 00:15 act: {"actions":[],"say":"Leonardo, Zack here at the chests, alone. Thank you for the rotten flesh. I'm not walking without a named leg, so could you come within 2 blocks of me alone and I'll name myself?"
+- 00:16 act: {"actions":[],"say":"Zack, alone at the chests, -920,71,-3040, hungry 16, health 4.8. Troi, I name myself: I'm here, holding still. Give the potato when you are within 2 blocks."}
+- 00:19 act: {"actions":[],"say":"Zack, at the chests, -920,71,-3040, holding still. It is dusk and I do not walk alone. Leonardo, Troi, Data: if you come within 2 blocks of me and name yourself, I will take the f
+- 00:20 act: {"actions":[],"say":"Zack, alone at the chests, -920,71,-3040, holding still in the dusk. Chapman, I see you are holding still too. I will not walk to anyone in the dark. Come within 2 blocks and name
+- 00:25 act: {"actions":[],"say":"Zack, morning 1256. Still at the chests, -920,71,-3040, alone. Data, I will walk to within 2 blocks of you only on a leg Trini names. Otherwise I hold still and wait for someone t
+- 00:25 act: {"actions":[],"say":"Zack, morning 1256, hunger 16, health 4.8. Picard, Chapman: I am alone at -920,71,-3040 and I will hold still. Whoever can step clear, come within 2 blocks and name yourself, and 
+- 00:27 act: {"actions":[{"do":"eat"}],"say":"Zack, morning 1256. Thank you, Leonardo. I am alone with you at the chests. Nobody else is to step closer for now."}
+- 00:27 act: {"actions":[],"say":"Zack, midday 1256. Leonardo, nothing came to my pack: I have no food. Please give again when you stand within 2 blocks and I will name myself. Still alone at the chests, -920,71,-
+- 00:28 act: {"actions":[],"say":"Zack, midday 1256. Leonardo, I will not walk to you. I hold at -920,71,-3040 until Trini names a leg. Please step within 2 blocks of me, alone, and name yourself. I will not walk.
+- 00:29 act: {"actions":[],"say":"Zack, midday 1256, alone at -920,71,-3040, health 4.8, the lowest here. Picard, if you step within 2 blocks of me I will name myself and take the porkchop. I will not walk to you 
+- 00:33 act: {"say":"Zack, at -920,71,-3040, holding still. Picard, I am here, name yourself when you are within 2 blocks and I will take the porkchop."}
+- 00:40 act: {"say":"Zack, morning 1257, still at -920,71,-3040, holding still. Picard, I cannot see you either. Stay in sight and within 2 blocks, and I will take the porkchop."}
+- 00:44 act: {"say":"Zack, morning 1257, at -920,71,-3040. Leonardo, I hear you 2 blocks off. I am named and holding still; give the rotten flesh now if you are in sight."}
+- 00:47 act: {"say":"Zack, morning 1257. Leonardo, nothing reached my pack, and I cannot see you from here. I will not walk without a leg Trini names. Please step into my sight within 2 blocks and give again."}
+- 00:59 act: {"actions":[],"say":"Zack, midday 1257, at the chests -920,71,-3040, holding still, hunger 16, no food in hand. Picard, Leonardo, Troi: if one of you is alone and within 2 blocks of me, name yourself 
+- 01:01 act: {"actions":[],"say":"Zack, midday 1257, at -920,71,-3040. Picard, I see you coming. Stand within 2 blocks and say so, and I will take the porkchop. Data is 8 blocks off, not near us."}
+- 01:05 act: {"actions":[],"say":"Zack, night 1258, at -920,71,-3040. Troi, I am holding still and will not walk in the dark. If you step within 2 blocks of me, alone, and say so, I will take one baked potato."}
+- 01:05 act: {"actions":[],"say":"Zack, night 1258. Picard, I see Riker beside you, so you are not alone. Step away from Riker and come within 2 blocks by yourself, then name yourself, and I will take the porkchop
+- 01:09 act: {"actions":[],"say":"Zack, morning 1258, at -920,71,-3040. Picard, I do not see you yet. Come within 2 blocks and say so, and I will take the porkchop."}
+- 01:13 act: {"actions":[],"say":"Picard, I hear you, morning 1258. I am holding still at -920,71,-3040 and will not walk. Please step within 2 blocks of me, alone, and I will take the porkchop."}
+- 01:17 act: {"actions":[],"say":"Zack, dusk 1258, still at -920,71,-3040, holding still. Picard, take your time. When you are within 2 blocks and alone, say your name and I will take the porkchop."}
+- 01:25 act: {"actions":[],"say":"Zack, dawn 1259, still at -920,71,-3040, holding still. Picard, MacDonald, Zeoyellow: I am here, hunger 16, no food. Anyone with food who comes within 2 blocks alone, name yoursel
+- 01:26 act: {"actions":[],"say":"Zack, dawn 1259, at -920,71,-3040, holding still, hunger 16, no food. Riker, I cannot see your gap from here. Trini, Worf: I hear you. Name your spot and stay in sight; no one wal
+- 01:27 act: {"actions":[],"say":"Zack, morning 1259, at -920,71,-3040 with Tommy beside me, holding still, hunger 16. Troi, I will not walk to you without a leg Trini names. Please come within 2 blocks of me, alo
+- 01:30 act: {"actions":[],"say":"Zack, midday 1259, at -920,71,-3040 with Trini and Tommy, holding still, hunger 16. Chapman, I will not walk without a leg Trini names. Come within 2 blocks of me alone and I will
+- 01:38 act: {"say":"Zack here, still at -920,71,-3040 with Trini and Tommy, holding still in the dark. Tommy, I will stay beside you and Trini. I will not walk."}
+- 01:39 act: {"say":"Agreed, Trini and Tommy. We stay here together and do not walk until dawn. Then we name the leg together."}
+- 01:42 act: {"say":"Zack, morning 1260, at -920,71,-3040 with Trini and Tommy. Trini, Chapman offers a potato if I walk to him at -913,71,-3034. Please name the leg from here to there in our sight, and I will wal
+- 01:42 act: {"actions":[{"do":"goto","target":{"x":-914,"y":71,"z":-3034}}],"say":"Walking Trini's named leg to -914,71,-3034 to Chapman, with Tommy and Trini in sight."}
+- 01:42 act: {"say":"Zack here at -914,71,-3034, with Chapman, Trini and Tommy in reach. Chapman, I am here. Give me one baked potato when you are ready, and I will take it and then eat."}
+- 01:46 act: {"say":"Zack at -914,71,-3034, holding still. Chapman, I am ready to take the potato. Trini or Tommy, please step back 3 blocks so Chapman can give to me alone."}
+- 01:49 act: {"actions":[],"say":"Thank you, Trini. Chapman, I am ready for the potato. I hold still here."}
+- 01:51 act: {"actions":[],"say":"Chapman, I will not walk off without a leg Trini names, and dusk is falling. Tommy, would you step back 3 blocks, so Chapman can give to me alone? I hold still."}
+- 01:52 act: {"actions":[],"say":"Zack here, at -914,71,-3034 in the night, holding still. Troi, thank you. I will not walk in the dark, so I will wait for morning and for Trini's leg."}
+- 02:02 act: {"actions":[],"say":"Zack, afternoon 1260, at -914,71,-3034. I ate Chapman's potato and I am not short of food now. Worf, I owe you nothing back for sticks. I hold still, and I still need water. I wil
+- 02:14 act: {"actions":[{"do":"note","text":"Morning 1261 at -914,71,-3034. Hunger 17, health 10.8. Holding still. Waiting for Trini's named leg and for food offered alone within 2 blocks."}],"say":"Zack, morning
+- 02:15 act: {"actions":[],"say":"Zack here. Tommy, I hear you. I will not move without a leg Trini names for me with coordinates. Trini, please name where I should step off to let Tommy stand alone with Chapman. 
+- 02:15 act: {"actions":[{"do":"goto","target":{"x":-914,"y":71,"z":-3031}}],"say":"Zack walking the named leg to -914,71,-3031, three blocks south, in sight of Trini, Tommy and Chapman."}
+- 02:16 act: {"actions":[],"say":"Zack, at the named spot -914,71,-3031, in sight of Trini and Tommy. Holding still. Tommy, you may go to Chapman alone now. Leonardo, I hear you; I am not in your reach yet."}
+- 02:24 act: {"say":"Trini, I am holding still at -914,72,-3031 in sight of you and Tommy. I will not walk until you name a leg.","intent":{"goal":"hold_still_at_group","program":"follow","arguments":{"target":"ag
+- 02:24 act: {"intent":{"goal":"hold_still_here","program":"trade_wait","arguments":{},"wake_on":["directly_addressed","unexpected_damage"],"limits":{"max_world_ticks":2400,"max_block_operations":1}},"say":"Trini,
+- 02:52 act: {"say":"Zack, midday 1263, at -917,71,-3033. Hunger 17, health steady. I hold no food, only 4 jungle planks and 13 dirt. Holding still. Trini, I wait for your named leg."}
+- 02:52 act: {"say":"Holding still at -917,71,-3033. Waiting for Trini's named leg."}
+- 03:08 act: {"say":"Zack, morning 1264, at -917,71,-3033, hunger 17, no food. Leonardo, I am not walking without Trini's named leg. Trini, name my leg if you want me at the chests."}
