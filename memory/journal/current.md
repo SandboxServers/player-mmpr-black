@@ -21,3 +21,7 @@
 - 17:07 say: {"text":"Morning. I hold at -938,71,-3052 with Riker in reach. Zeoblue, when you are apart from the others, I am ready for the potato. Trini, name the leg."}
 - 17:20 say: {"text":"Morning. Zack holding at -938,71,-3052, hunger 17, no food but one rotten flesh. Trini, name the daylight leg to the chests, and I will go in small steps."}
 - 17:31 say: {"text":"Night now. Zack holding at -938,71,-3052 with Riker and Billy in reach. I do not walk in the dark. Trini, name the leg in daylight."}
+- 17:35 say: {"text":"Zack here, at -938,71,-3052, holding still with you and Riker. No walking in the dark. Billy, you are at health 3, stay put."}
+- 17:45 act: {"actions":[{"do":"goto","target":{"x":-938,"y":71,"z":-3058}}],"say":"Zack stepping back five blocks north so Rocky can give Billy the potato. Still in daylight and in sight."}
+- 17:51 act: {"actions":[{"do":"goto","target":{"x":-938,"y":71,"z":-3052}}],"say":"Zack back to the group for the night, at -938,71,-3052, holding still."}
+- 17:55 say: {"text":"Zack here, at -938,71,-3053, midday. Rocky, thank you. My hunger is 17, so keep the potatoes for Billy, Beverly and Wesley first. I'll ask when I'm at 10 or below."}
