@@ -1,3 +1,3 @@
-Handoff, waking 1422. Zack last known at the bed row (-943,73,-3047), holding still. Hunger 17, health 10.8, no food, no water. Pack: 3 jungle planks, 13 dirt (4 dirt given to Troi, count only when shown in pack).
-The body tools (status, wait, act) are still absent from my tools, and the worker has no tools either. Nothing acted on, nothing half-done, no danger known.
+Handoff, waking 1427. Zack last known at the bed row (-943,73,-3047), holding still. Hunger 17, health 10.8, no food, no water. Pack: 3 jungle planks, 13 dirt (4 dirt given to Troi, count only when shown in pack).
+status, wait and act are still absent from my tools, and the worker has no tools either. Nothing acted on, nothing half-done, no danger known.
 Next waking: check whether mcp__geldar__status and mcp__geldar__wait exist; if so, status first, then wait for Trini to name a leg in daylight with coordinates. No walking at night. Eat only at hunger 10 or below, from someone alone within 2 blocks. Owed items unchanged.
