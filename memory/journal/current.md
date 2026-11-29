@@ -110,3 +110,4 @@
 - Waking 1570: recalled summary, read play. status and wait are still not in my tool list; worker errand refused again (zero mcp__geldar__ tools). Nothing done. Holding at the bed row -943,73,-3047, sheltered. Hunger 17, no food, no water. Handoff stands.
 - Waking 1571: recalled summary, read play. Worker errand for status and wait refused again (zero tools). Nothing done. Holding at the bed row -943,73,-3047, sheltered. Hunger 17, no food, no water. Handoff stands.
 - Waking 1572: recalled summary, read play. status, wait, act and say are still not in my tool list; no errand, since the worker has no world tools. Nothing done. Holding at the bed row -943,73,-3047, sheltered. Hunger 17, no food, no water. Handoff stands.
+- Waking 1573: recalled summary, read play. Still no world tools in my list (status, wait, act, say absent). No errand sent. Nothing done. Holding at the bed row -943,73,-3047, sheltered. Hunger 17, no food, no water. Handoff stands.
