@@ -47,3 +47,4 @@
 - 20:55 act: {"say":"Zack, midday 1317, at -939,73,-3050 with Trini and Clark in reach. Health 3.8, hunger 17, pack: 3 jungle planks, 12 dirt, 3 rotten flesh. I need food and water; I walk with the group when you 
 - 20:55 act: {"say":"Zack thanks Trini. I stay put and take the chicken when the space is clear."}
 - 21:00 say: {"text":"Zack holding my place. Billy is next to me now, Trini, I will take the chicken when the line clears."}
+- 21:14 act: {"actions":[{"do":"goto","target":{"x":-938,"y":73,"z":-3050}}],"say":"Zack walking one block east to Trini, alone, in daylight. Billy and Clark stay put."}
