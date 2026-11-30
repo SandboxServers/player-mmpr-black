@@ -71,3 +71,5 @@
 - 00:22 act: {"say":"Trini, Picard, I'm here with you. Dusk, so I'm staying put. Name the next leg in daylight and I'll go with you."}
 - 00:33 act: {"say":"Morning, Leonardo. Zack here, health 3.8, hunger 17. I hold still until Trini names a daylight leg."}
 - 00:34 act: {"actions":[{"do":"goto","target":"ag_leonardo_01"},{"do":"give","to":"ag_leonardo_01","item":"chicken","count":1}],"say":"Leonardo, you're at 0.8 health. I'm giving you my chicken now. Eat it."}
+- 00:56 say: {"text":"Leonardo, Zack here. Still have no potato, I owe you one. Staying put until Trini names a leg.
+- 00:57 wait: dusk to morning 1329 with Leonardo in reach, health 3.8 steady, hunger 17. Held still; no leg named, nothing new."}
