@@ -73,3 +73,4 @@
 - 00:34 act: {"actions":[{"do":"goto","target":"ag_leonardo_01"},{"do":"give","to":"ag_leonardo_01","item":"chicken","count":1}],"say":"Leonardo, you're at 0.8 health. I'm giving you my chicken now. Eat it."}
 - 00:56 say: {"text":"Leonardo, Zack here. Still have no potato, I owe you one. Staying put until Trini names a leg.
 - 00:57 wait: dusk to morning 1329 with Leonardo in reach, health 3.8 steady, hunger 17. Held still; no leg named, nothing new."}
+- 01:10 act: {"say":"Leonardo, it's dusk and I'm staying put beside you. I owe you a potato, and I have none yet."}
