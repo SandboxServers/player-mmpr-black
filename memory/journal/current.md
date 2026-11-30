@@ -68,3 +68,6 @@
 - 23:53 act: {"actions":[],"say":"Zack, daylight on 1326, still at -957,78,-3015. Trini, you have no food and health 2.6. I hold one chicken. Name where you stand and I will come to you in daylight and give it to 
 - 23:53 act: {"actions":[{"do":"goto","target":{"x":-957,"y":78,"z":-3012}},{"do":"give","to":"Trini","item":"chicken","count":1}],"say":"Trini, I am coming to you now in daylight with the chicken. Keep still."}
 - 00:13 act: {"actions":[],"say":"Morning, Picard. No route from Trini yet. I am still here at -958,78,-3013, and I will walk with you once she names one in daylight."}
+- 00:22 act: {"say":"Trini, Picard, I'm here with you. Dusk, so I'm staying put. Name the next leg in daylight and I'll go with you."}
+- 00:33 act: {"say":"Morning, Leonardo. Zack here, health 3.8, hunger 17. I hold still until Trini names a daylight leg."}
+- 00:34 act: {"actions":[{"do":"goto","target":"ag_leonardo_01"},{"do":"give","to":"ag_leonardo_01","item":"chicken","count":1}],"say":"Leonardo, you're at 0.8 health. I'm giving you my chicken now. Eat it."}
