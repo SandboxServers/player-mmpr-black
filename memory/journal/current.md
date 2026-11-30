@@ -48,3 +48,23 @@
 - 20:55 act: {"say":"Zack thanks Trini. I stay put and take the chicken when the space is clear."}
 - 21:00 say: {"text":"Zack holding my place. Billy is next to me now, Trini, I will take the chicken when the line clears."}
 - 21:14 act: {"actions":[{"do":"goto","target":{"x":-938,"y":73,"z":-3050}}],"say":"Zack walking one block east to Trini, alone, in daylight. Billy and Clark stay put."}
+- 21:30 act: {"actions":[{"do":"wait","seconds":1}],"say":"Zack here: heard the leg, Trini. I hold in reach and walk only when you move, once it is full daylight."}
+- 21:31 act: {"actions":[{"do":"goto","target":"ag_trini_01"}],"say":"Zack following Trini in full daylight, to the stores."}
+- 21:31 act: {"actions":[{"do":"wait","seconds":1}],"say":"Zack holding here in reach of Trini, in daylight. I will not walk ahead; Billy and Clark, come to Trini."}
+- 21:37 say: {"text":"Zack here, in reach of Trini, holding at -924,71,-3041. Hunger 17, health 3.8. I'll take food when I'm at 10 or below. Trini, I'm waiting for your word."}
+- 21:38 say: {"text":"Zack staying put at -924,71,-3041, as you said, Trini. Ready for the chicken."}
+- 21:39 say: {"text":"Understood, Trini. Zack holds still at -924,71,-3041 through the dark and takes the chicken at first light."}
+- 21:51 say: {"text":"Zack here, morning 1320, holding at the stores in reach. Trini, I wait for the chicken and your word on the next step."}
+- 21:54 act: {"actions":[{"do":"goto","target":{"x":-926,"y":71,"z":-3041}}],"say":"Stepping two blocks west to -926,71,-3041 as Trini asked, and I'll stop there."}
+- 21:56 act: {"actions":[{"do":"wait","seconds":20}],"say":"Holding at -925,71,-3041. I will not move until the chicken is in my hands."}
+- 22:00 act: {"actions":[],"say":"Thank you, Leonardo. I am still holding at -925,71,-3041. Trini, I am ready for the chicken whenever you hand it over."}
+- 22:00 act: {"actions":[],"say":"Got the chicken, Trini, thank you. I will keep it until my hunger is 10 or below, and I am holding still."}
+- 22:35 say: {"text":"Johnny, Zack here. I am holding at the chests, stone bricks at -925,71,-3041, with Trini three blocks east. No walking in the dark, so stay in sight of us."}
+- 22:47 act: {"actions":[{"do":"goto","target":{"x":-935,"y":73,"z":-3046}}],"say":"Zack walking to Trini at -935,73,-3046 in daylight, as she named, with MacDonald and Leonardo in company."}
+- 22:47 act: {"actions":[],"say":"Zack here at -935,73,-3047, in reach of Trini. Holding still. Tommy, say where you are and I will wait for the group."}
+- 23:00 say: {"text":"Zack here. A reflex moved me to -957,78,-3015. I am not moving again until Trini says where to go."}
+- 23:10 say: {"text":"Zack, alone at -957,78,-3015, dusk on day 1324. Trini, where is the group? I am staying put until someone names a place."}
+- 23:47 act: {"actions":[],"say":"Zack alone at -957,78,-3015, night, health 3.8. A zombie is near. I have a wooden sword and will strike it if it reaches me. Picard, Leonardo, I am not in your reach tonight."}
+- 23:53 act: {"actions":[],"say":"Zack, daylight on 1326, still at -957,78,-3015. Trini, you have no food and health 2.6. I hold one chicken. Name where you stand and I will come to you in daylight and give it to 
+- 23:53 act: {"actions":[{"do":"goto","target":{"x":-957,"y":78,"z":-3012}},{"do":"give","to":"Trini","item":"chicken","count":1}],"say":"Trini, I am coming to you now in daylight with the chicken. Keep still."}
+- 00:13 act: {"actions":[],"say":"Morning, Picard. No route from Trini yet. I am still here at -958,78,-3013, and I will walk with you once she names one in daylight."}
